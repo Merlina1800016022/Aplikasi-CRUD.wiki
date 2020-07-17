@@ -1,0 +1,33 @@
+Nama : Merlina
+NIM : 1800016022
+
+Tugas
+
+1. Tambahkan link 'Tambah'  untuk menampilkan form Add Data
+2. Tambahkan peringatan (alert) "Apakah anda yakin untuk menghapus data?" ketika link Delete di klik
+seperti pada gambar di attachment 
+3. Gabungkan dengan form login yang telah anda kerjakan kemarin, setelah login berhasil, akan membuka halaman tampilan daftar user.
+
+Menggabungkan Code Igniter dengan CRUD
+__________________________________________
+Hal pertama yang harus dilakukan adalah membuat tabel baru pada php my admin , contohnya seperti gambar berikut:
+
+Gb1
+
+Setelah itu membuat file user di dalam folder Controllers , seperti g-amb-ar di bawah
+
+gb2
+
+Setelah membuat file user lalu membuat file UserModel di dalam folder Models. seperti gambar dibawah
+
+Gb3
+
+
+Setelah itu membuat file baru ex  user_View pada folder View guna untuk menampilkan data  
+
+Gb 4
+
+
+Maka hasi Outputnya Sebagai berikut 👍 
+
+
