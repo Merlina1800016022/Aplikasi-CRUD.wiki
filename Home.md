@@ -38,6 +38,9 @@ Setelah itu membuat file baru index.php pada folder View
 
 
 
-Maka hasi Outputnya Sebagai berikut 👍 
+setelah itu membuat file create
+
+![buat](https://user-images.githubusercontent.com/62318698/88446492-7bee2200-ce54-11ea-98e2-25222e661e12.PNG)
+
 
 
