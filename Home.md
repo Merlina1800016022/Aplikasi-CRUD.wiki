@@ -29,9 +29,13 @@ Setelah membuat file user lalu membuat file UserModel di dalam folder Models. se
 
 
 
-Setelah itu membuat file baru ex  user_View pada folder View guna untuk menampilkan data  
+Setelah itu membuat file baru index.php pada folder View   
 
-Gb 4
+![index1](https://user-images.githubusercontent.com/62318698/88446254-b5be2900-ce52-11ea-8a10-cf76fb3b10bb.PNG)
+
+
+![index2](https://user-images.githubusercontent.com/62318698/88446255-b8b91980-ce52-11ea-83c3-557fc9d4ea88.PNG)
+
 
 
 Maka hasi Outputnya Sebagai berikut 👍 
