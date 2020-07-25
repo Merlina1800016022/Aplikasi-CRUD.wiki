@@ -25,7 +25,8 @@ Setelah itu membuat file user di dalam folder Controllers , seperti gambar di ba
 
 Setelah membuat file user lalu membuat file UserModel di dalam folder Models. seperti gambar dibawah
 
-Gb3
+![model](https://user-images.githubusercontent.com/62318698/88446158-e8b3ed00-ce51-11ea-9c87-5b608493ed86.PNG)
+
 
 
 Setelah itu membuat file baru ex  user_View pada folder View guna untuk menampilkan data  
