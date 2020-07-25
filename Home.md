@@ -12,7 +12,8 @@ Menggabungkan Code Igniter dengan CRUD
 __________________________________________
 Hal pertama yang harus dilakukan adalah membuat tabel baru pada php my admin , contohnya seperti gambar berikut:
 
-Gb1
+![crud1](https://user-images.githubusercontent.com/62318698/88446061-27957300-ce51-11ea-9f6b-2703cfd248f4.PNG)
+
 
 Setelah itu membuat file user di dalam folder Controllers , seperti g-amb-ar di bawah
 
