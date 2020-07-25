@@ -43,4 +43,8 @@ setelah itu membuat file create
 ![buat](https://user-images.githubusercontent.com/62318698/88446492-7bee2200-ce54-11ea-98e2-25222e661e12.PNG)
 
 
+fitur edit
+
+
+![edit](https://user-images.githubusercontent.com/62318698/88446523-cb345280-ce54-11ea-8414-d15d53c12a9d.PNG)
 
