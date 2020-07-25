@@ -17,7 +17,11 @@ Hal pertama yang harus dilakukan adalah membuat tabel baru pada php my admin , c
 
 Setelah itu membuat file user di dalam folder Controllers , seperti gambar di bawah
 
-gb2
+![user1](https://user-images.githubusercontent.com/62318698/88446112-8f4bbe00-ce51-11ea-98e7-d1507d82793f.PNG)
+
+
+![user2](https://user-images.githubusercontent.com/62318698/88446115-91158180-ce51-11ea-8473-b6b36c072fd1.PNG)
+
 
 Setelah membuat file user lalu membuat file UserModel di dalam folder Models. seperti gambar dibawah
 
